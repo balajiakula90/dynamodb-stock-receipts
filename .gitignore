@@ -1,0 +1,15 @@
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.aws/
+
+# Python environments and test files generated on your computer
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# AWS SAM build output
+.aws-sam/
